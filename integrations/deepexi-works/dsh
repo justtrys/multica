@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+resources="/Applications/滴普Works.app/Contents/Resources"
+export ELECTRON_RUN_AS_NODE=1
+exec "$resources/../MacOS/DeepexiWorks" "$(dirname "$0")/launch.cjs" "$@"
